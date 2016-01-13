@@ -1,0 +1,26 @@
+# Słownik Referencyjny
+
+Angielski | Polski | Komentarz
+------------- | ------------- | -------------
+Dashboard | Panel |
+Website | Witryna |
+Store | Sklep |
+Store View | Widok sklepu |
+Scope | Poziom |
+Simple Product  | Produkt prosty |
+Configurable Product  | Produkt konfigurowalny |
+Grouped Product | Produkt zgrupowany |
+Virtual Product | Produkt wirtualny |
+Bundle Product | Produkt pakietowy |
+Downloadable Product | Produkt pobieralny |
+Attribute | Cecha |
+Attribute Set | Zestaw cech |
+SKU | SKU |
+Wishlist | Schowek |
+Reward Points | |
+Cache | Pamięć podręczna |
+Design | |
+Admin | Administrator |
+Backup | Kopia zapasowa |
+Grand Total | |
+Subtotal | |
