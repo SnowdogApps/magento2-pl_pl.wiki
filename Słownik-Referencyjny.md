@@ -19,6 +19,7 @@ Reward Points | |
 Cache | Pamięć podręczna |
 Design | |
 Layout | | 
+WYSIWYG | | 
 Admin | Administrator |
 Backup | Kopia zapasowa |
 Grand Total | |
