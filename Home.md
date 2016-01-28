@@ -25,4 +25,5 @@ Backup | Kopia zapasowa |
 Grand Total | |
 Subtotal | |
 Newsletter | Newsletter | 
+Shopping Cart | Koszyk | 
 subscribe | zamówić newsletter | opcja "zapisać się do newslettera" jest niepoprawna
