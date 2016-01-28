@@ -18,6 +18,7 @@ Wishlist | Schowek |
 Reward Points | |
 Cache | Pamięć podręczna |
 Design | |
+Layout | | 
 Admin | Administrator |
 Backup | Kopia zapasowa |
 Grand Total | |
