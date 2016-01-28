@@ -30,5 +30,6 @@ Checkout | Kasa |
 Quote | Koszyk | 
 Order | Zamówienie | 
 (Discount) Coupon | Kupon rabatowy | 
+Gift Registry | | 
 edit | zmień |
 subscribe | zamów newsletter | opcja "zapisać się do newslettera" jest niepoprawna
