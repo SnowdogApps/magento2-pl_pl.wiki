@@ -29,5 +29,6 @@ Shopping Cart | Koszyk |
 Checkout | Kasa | 
 Quote | Koszyk | 
 Order | Zamówienie | 
+(Discount) Coupon | Kupon rabatowy | 
 edit | zmień |
 subscribe | zamów newsletter | opcja "zapisać się do newslettera" jest niepoprawna
