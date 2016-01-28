@@ -24,3 +24,5 @@ Admin | Administrator |
 Backup | Kopia zapasowa |
 Grand Total | |
 Subtotal | |
+Newsletter | Newsletter | 
+subscribe | zamówić newsletter | opcja "zapisać się do newslettera" jest niepoprawna
