@@ -28,4 +28,4 @@ Newsletter | Newsletter |
 Shopping Cart | Koszyk | 
 Checkout | Kasa | 
 edit | zmień |
-subscribe | zamówić newsletter | opcja "zapisać się do newslettera" jest niepoprawna
+subscribe | zamów newsletter | opcja "zapisać się do newslettera" jest niepoprawna
