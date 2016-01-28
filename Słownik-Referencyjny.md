@@ -1,5 +1,3 @@
-# Słownik Referencyjny
-
 Angielski | Polski | Komentarz
 ------------- | ------------- | -------------
 Dashboard | Panel |
