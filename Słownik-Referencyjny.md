@@ -31,5 +31,6 @@ Quote | Koszyk |
 Order | Zamówienie | 
 (Discount) Coupon | Kupon rabatowy | 
 Gift Registry | | 
+Private Sales | | 
 edit | zmień |
 subscribe | zamów newsletter | opcja "zapisać się do newslettera" jest niepoprawna
