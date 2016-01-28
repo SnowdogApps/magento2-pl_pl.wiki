@@ -27,5 +27,7 @@ Subtotal | |
 Newsletter | Newsletter | 
 Shopping Cart | Koszyk | 
 Checkout | Kasa | 
+Quote | Koszyk | 
+Order | Zamówienie | 
 edit | zmień |
 subscribe | zamów newsletter | opcja "zapisać się do newslettera" jest niepoprawna
