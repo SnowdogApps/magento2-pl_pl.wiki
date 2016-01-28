@@ -26,4 +26,5 @@ Grand Total | |
 Subtotal | |
 Newsletter | Newsletter | 
 Shopping Cart | Koszyk | 
+Checkout | Kasa | 
 subscribe | zamówić newsletter | opcja "zapisać się do newslettera" jest niepoprawna
