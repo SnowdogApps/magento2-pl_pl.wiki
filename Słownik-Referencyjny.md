@@ -1,3 +1,5 @@
+Zanim przystąpisz do tłumaczenia, koniecznie zapoznaj się z dalszą zawartością tego dokumentu!
+
 Angielski | Polski | Komentarz
 ------------- | ------------- | -------------
 Website | Witryna |
