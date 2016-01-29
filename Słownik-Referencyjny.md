@@ -32,5 +32,5 @@ Order | Zamówienie |
 (Discount) Coupon | Kod rabatowy | 
 Gift Registry | | 
 Private Sales | | 
-edit | zmień |
+edit | zmień | "zmiany" lub "modyfikacja"
 subscribe | zamów newsletter | opcja "zapisać się do newslettera" jest niepoprawna
