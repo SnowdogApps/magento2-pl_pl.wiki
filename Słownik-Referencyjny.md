@@ -29,7 +29,7 @@ Shopping Cart | Koszyk |
 Checkout | Kasa | 
 Quote | Koszyk | 
 Order | Zamówienie | 
-(Discount) Coupon | Kody rabatowy | 
+(Discount) Coupon | Kod rabatowy | 
 Gift Registry | | 
 Private Sales | | 
 edit | zmień |
