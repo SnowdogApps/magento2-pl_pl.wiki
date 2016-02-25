@@ -2,6 +2,7 @@ Zanim przystąpisz do tłumaczenia, koniecznie zapoznaj się z dalszą zawartoś
 
 Angielski | Polski | Komentarz
 ------------- | ------------- | -------------
+ID | Identyfikator | |
 Website | Witryna |
 Store | Sklep |
 Store View | Widok sklepu |
