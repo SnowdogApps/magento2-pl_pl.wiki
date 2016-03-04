@@ -18,7 +18,7 @@ Attribute Set | Zestaw cech |
 Wishlist | Schowek |
 Reward Points | |
 Cache | Pamięć podręczna |
-Design | |
+Design | Wygląd |
 Layout | | 
 Admin | Administrator |
 Backup | Kopia zapasowa |
