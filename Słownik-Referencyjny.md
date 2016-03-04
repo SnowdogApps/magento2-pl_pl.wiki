@@ -29,9 +29,11 @@ Shopping Cart | Koszyk |
 Quote | Koszyk | 
 (Discount) Coupon | Kod rabatowy | 
 Gift Registry | | 
-Private Sales | | 
+Private Sales | Sprzedaż prywatna | 
 edit | zmień | "zmiany" lub "modyfikacja"
 subscribe | zamów newsletter | opcja "zapisać się do newslettera" jest niepoprawna
+Up-sell | Sprzedaż dodatkowa | |
+Cross-sell | Sprzedaż uzupełniająca | |
 
 Jako suplement do powyżej tabeli należy traktować [Słownik Referencyjny Wolnego Oprogramowania](http://slownik.lokalne.net/).
 
