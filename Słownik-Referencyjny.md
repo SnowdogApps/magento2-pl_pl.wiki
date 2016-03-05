@@ -34,6 +34,7 @@ edit | zmień | "zmiany" lub "modyfikacja"
 subscribe | zamów newsletter | opcja "zapisać się do newslettera" jest niepoprawna
 Up-sell | Sprzedaż dodatkowa | |
 Cross-sell | Sprzedaż uzupełniająca | |
+Review | Opinia | |
 
 Jako suplement do powyżej tabeli należy traktować [Słownik Referencyjny Wolnego Oprogramowania](http://slownik.lokalne.net/).
 
